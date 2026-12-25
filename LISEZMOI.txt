@@ -1,25 +1,14 @@
-SITE AI2R TRANS — VERSION DE PRÉSENTATION
-==========================================
+SITE AI2R TRANS — VERSION AVEC LES INFORMATIONS OFFICIELLES (décembre 2026)
+=========================================================================
 
-Ce dossier contient tout le site : index.html, les vidéos, les logos et les images.
-Il fonctionne sans base de données (pas de Firebase).
+Contenu : index.html, favicon.png, et les dossiers img (logo officiel), logos (CMA CGM), video (camion).
+Aucune base de données : le formulaire de devis et la demande de suivi ouvrent un message
+pré-rempli sur WhatsApp (+212 6 49 91 30 60) ou par e-mail (contact@ai2rtrans.com).
 
-METTRE EN LIGNE EN 2 MINUTES (Netlify Drop, gratuit)
-1. Dézippez ce dossier sur votre ordinateur.
-2. Allez sur https://app.netlify.com/drop
-3. Glissez le dossier « site-ai2r-trans » dans la page.
-4. Netlify donne une adresse du type https://nom-au-hasard.netlify.app : c'est le lien à envoyer au gérant.
-   (Créez un compte gratuit pour garder le site en ligne et changer le nom de l'adresse.)
-
-AUTRE SOLUTION : GITHUB PAGES
-1. Créez un dépôt sur GitHub (ex. ai2r-trans).
-2. Envoyez tout le contenu du dossier (index.html à la racine).
-3. Paramètres > Pages > Branche « main » > Enregistrer.
-4. Adresse : https://VOTRE-COMPTE.github.io/ai2r-trans/
-
-À COMPLÉTER AVANT LA VRAIE MISE EN LIGNE
-- Les textes entre crochets [ ] (chiffres, année, adresse, téléphone, ICE, RC…).
-- Le numéro WhatsApp : dans index.html, cherchez  var WHATSAPP = '';
-  et mettez le numéro au format international sans + ni espaces, ex. '2126XXXXXXXX'.
-  Le formulaire de devis enverra alors la demande directement sur WhatsApp.
-- L'accord des clients pour afficher leurs logos.
+METTRE À JOUR LE SITE SUR GITHUB PAGES
+1. Ouvrez le dépôt sur github.com.
+2. Add file > Upload files : glissez TOUT le contenu de ce dossier (pas le dossier lui-même).
+3. Commit changes. Les fichiers de même nom sont remplacés.
+4. Attendez 1 à 2 minutes et rechargez le site.
+Les anciens fichiers qui ne servent plus (logos e-Xport, SMAEX, Power Export, Export Morocco Now,
+video/logo.mp4, img/camion-rond.jpg, favicon.svg) peuvent être supprimés du dépôt ; ils ne gênent pas.
