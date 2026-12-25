@@ -1,14 +1,15 @@
-SITE AI2R TRANS — VERSION AVEC LES INFORMATIONS OFFICIELLES (décembre 2026)
-=========================================================================
+SITE AI2R TRANS — VERSION OFFICIELLE (décembre 2026)
+====================================================
 
-Contenu : index.html, favicon.png, et les dossiers img (logo officiel), logos (CMA CGM), video (camion).
-Aucune base de données : le formulaire de devis et la demande de suivi ouvrent un message
-pré-rempli sur WhatsApp (+212 6 49 91 30 60) ou par e-mail (contact@ai2rtrans.com).
+Contenu :
+- index.html : tout le site. Les logos (AI2R TRANS, clients, fournisseurs) sont intégrés dedans.
+- video/camion.mp4 : la vidéo d'accueil.
+- video/logo-officiel.mp4 : l'animation du logo dans « À propos ».
+- img/camion-poster.jpg : l'image affichée avant le démarrage de la vidéo d'accueil.
 
 METTRE À JOUR LE SITE SUR GITHUB PAGES
 1. Ouvrez le dépôt sur github.com.
-2. Add file > Upload files : glissez TOUT le contenu de ce dossier (pas le dossier lui-même).
-3. Commit changes. Les fichiers de même nom sont remplacés.
-4. Attendez 1 à 2 minutes et rechargez le site.
-Les anciens fichiers qui ne servent plus (logos e-Xport, SMAEX, Power Export, Export Morocco Now,
-video/logo.mp4, img/camion-rond.jpg, favicon.svg) peuvent être supprimés du dépôt ; ils ne gênent pas.
+2. Add file > Upload files : glissez index.html ET les dossiers video et img (sélectionnez tout le contenu du dossier).
+3. Commit changes, puis attendez 1 à 2 minutes et rechargez le site.
+Si l'animation du logo ne bouge pas, c'est que video/logo-officiel.mp4 n'a pas été envoyé :
+le logo s'affiche alors en image fixe.
