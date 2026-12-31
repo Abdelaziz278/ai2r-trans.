@@ -157,8 +157,27 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .person .av{flex:none;width:52px;height:52px;border-radius:50%;background:var(--navy);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:18px}
 .person b{display:block;color:var(--navy)}.person span{font-size:15px;color:var(--mut)}
 
+.engs{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:14px}
+.engs li{display:grid;grid-template-columns:48px minmax(0,1fr);gap:14px;background:#fff;border:1px solid var(--line);border-radius:8px;padding:20px}
+.engs i{font-style:normal;font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:44px;line-height:.9;color:var(--blue)}
+.engs b{display:block;color:var(--navy);font-size:18px;margin-bottom:4px}
+.engs span{display:block;color:#3d4660;font-size:16px;line-height:1.5}
+.engs li.dl .btn{white-space:normal;text-align:center;min-height:54px;padding:10px 18px;font-size:16px;line-height:1.25}
+.engs li.dl{display:flex;align-items:center;justify-content:center;background:var(--soft);border-style:dashed}
+.h3q{margin:0 0 14px;font-size:22px;color:var(--navy)}
+table.obj{width:100%;border-collapse:collapse;font-size:16px}
+.obj th{text-align:left;font-size:13px;color:var(--mut);font-weight:600;padding:8px 10px;border-bottom:2px solid var(--navy)}
+.obj td{padding:12px 10px;border-bottom:1px solid var(--line);color:var(--navy)}
+.obj .r{text-align:right;white-space:nowrap;font-weight:700}
+.obj td.r{color:var(--blue);font-family:'Barlow Condensed',sans-serif;font-size:22px}
+.themes{list-style:none;margin:16px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.themes li{background:#fff;border:1px solid var(--line);border-radius:99px;padding:6px 12px;font-size:14px;font-weight:600;color:var(--navy)}
+.quality{background:var(--soft)}
+.quality .qnum{background:#fff}
+
 /* Flotte */
-.fleet{background:var(--soft)}
+.fleet{background:#fff}
+.fleet .fcard,.fleet .sup{background:var(--soft)}
 .fgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
 @media(max-width:900px){.fgrid{grid-template-columns:minmax(0,1fr)}}
 .fcard{background:#fff;border:1px solid var(--line);border-radius:8px;padding:26px}
@@ -175,6 +194,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .partners span{background:var(--soft);border:1px solid var(--line);border-radius:99px;padding:6px 12px;font-weight:600;font-size:14px;color:var(--navy)}
 
 /* Devis */
+.quote-sec{background:var(--soft)}
 .quote-sec .grid{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:28px}
 @media(max-width:900px){.quote-sec .grid{grid-template-columns:minmax(0,1fr)}}
 form.devis{background:#fff;border:1px solid var(--line);border-radius:8px;padding:clamp(22px,3vw,40px);box-shadow:0 20px 50px rgba(10,20,56,.08);display:flex;flex-direction:column;gap:18px}
@@ -405,31 +425,50 @@ footer .stack{display:flex;flex-direction:column;gap:8px}
 
 <section class="sec quality" id="qualite">
 <div class="wrap">
-<div class="grid">
+<div class="head" style="max-width:860px">
+<p class="kick">Qualité</p>
+<h2 class="h2">Nos 7 engagements qualité</h2>
+<p class="lead">Nous organisons chaque transport, national ou international, selon vos instructions, le contrat et la réglementation. Nous visons la ponctualité, une marchandise préservée, la sécurité des personnes et des documents en ordre, avec nos camions comme avec nos sous-traitants.</p>
+</div>
+<ol class="engs">
+<li><i>1</i><div><b>Une mission préparée</b><span>Nous vérifions chaque ordre de transport avant de le confirmer : dates, trajet, camion, conducteur et documents.</span></div></li>
+<li><i>2</i><div><b>Des conducteurs formés</b><span>Six modules pour tous : qualité, sécurité, gestion de la mission, sûreté, panne ou accident, incidents.</span></div></li>
+<li><i>3</i><div><b>Une marchandise protégée</b><span>Le conducteur contrôle la remorque avant de partir. Si elle nous est remise scellée, il contrôle le scellé.</span></div></li>
+<li><i>4</i><div><b>Un transport suivi</b><span>Nos tracteurs sont équipés d’un GPS. Nous vous donnons la position de votre transport sur demande.</span></div></li>
+<li><i>5</i><div><b>Un client prévenu</b><span>Nous vous informons dès que nous avons connaissance d’un retard ou d’un incident. Pour une réclamation, nous visons une première réponse en 2 jours ouvrés au plus.</span></div></li>
+<li><i>6</i><div><b>Des partenaires sous contrat</b><span>Nos sous-traitants signent un contrat et doivent respecter les mêmes règles que nous.</span></div></li>
+<li><i>7</i><div><b>Des progrès mesurés</b><span>Nous suivons nos résultats chaque mois et nous corrigeons les écarts relevés en audit.</span></div></li>
+<li class="dl"><a class="btn" href="docs/engagements-qualite-ai2r-trans.pdf" target="_blank" rel="noopener" download><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg> Télécharger nos engagements (PDF)</a></li>
+</ol>
+<div class="grid" style="margin-top:56px">
 <div>
-<div class="head" style="margin-bottom:28px">
-<p class="kick">Qualité et organisation</p>
-<h2 class="h2">Chaque voyage noté, ligne par ligne</h2>
+<h3 class="h3q">Nos objectifs pour 2027</h3>
+<table class="obj">
+<thead><tr><th>Indicateur</th><th class="r">Objectif</th></tr></thead>
+<tbody>
+<tr><td>Livraisons dans le délai convenu</td><td class="r">≥ 95 %</td></tr>
+<tr><td>Voyages sans dommage ni manquant</td><td class="r">≥ 98 %</td></tr>
+<tr><td>Première réponse aux réclamations</td><td class="r">≤ 2 jours ouvrés</td></tr>
+<tr><td>Maintenance préventive faite à l’échéance</td><td class="r">≥ 95 %</td></tr>
+<tr><td>Conducteurs formés sur les modules requis</td><td class="r">≥ 90 %</td></tr>
+</tbody>
+</table>
+<p class="fnote" style="margin-top:12px">Objectifs internes fixés par la direction et suivis chaque mois. Notre ambition : zéro incident.</p>
 </div>
-<ul class="checks">
-<li><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#d8232a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg><div><b>Des véhicules entretenus, propres et suivis par GPS.</b></div></li>
-<li><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#d8232a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg><div><b>Une marchandise protégée contre le vol, la casse et la contamination.</b></div></li>
-<li><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#d8232a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg><div><b>Chaque incident ou réclamation noté et traité.</b></div></li>
-<li><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#d8232a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg><div><b>Nos sous-traitants tenus aux mêmes exigences.</b></div></li>
-</ul>
-<p class="quote">Chaque voyage est noté ligne par ligne, et le client valide le tableau avant la facture : date de départ, tracteur, remorque, trajet, kilomètres et référence du client.</p>
+<div>
+<h3 class="h3q">Chaque voyage laisse une trace écrite</h3>
+<p class="quote" style="margin-top:0">Pour nos contrats réguliers, chaque voyage est noté ligne par ligne et le client valide le tableau avant la facture : date de départ, tracteur, remorque, trajet, kilomètres et référence du client.</p>
+<div class="qnums" style="margin-top:18px">
+<div class="qnum"><b>35</b><span>points contrôlés dans notre grille d’auto-audit</span></div>
+<div class="qnum"><b>8</b><span>thèmes suivis dans un seul outil de gestion</span></div>
 </div>
-<div class="qnums">
-<div class="qnum"><b>35</b><span>points contrôlés dans notre grille qualité</span></div>
-<div class="qnum"><b>8</b><span>thèmes : documents, audits, incidents, chauffeurs, véhicules, sous-traitants…</span></div>
-<div class="qnum"><b>11</b><span>personnes actives dans l’équipe, chauffeurs compris</span></div>
-<div class="qnum"><b>1 seul outil</b><span>pour les missions, les factures, la flotte, les documents et les contrôles</span></div>
+<ul class="themes"><li>Management de la qualité</li><li>Documents</li><li>Audits internes</li><li>Incidents et réclamations</li><li>Chauffeurs</li><li>Véhicules</li><li>Sous-traitants</li><li>Opérations de transport</li></ul>
 </div>
 </div>
 <div class="team">
 <div class="person"><span class="av">NA</span><div><b>Naoual Akil</b><span>Gérante</span></div></div>
+<div class="person"><span class="av">AB</span><div><b>Ahmed Bakkar</b><span>Responsable qualité : réclamations, indicateurs, audits</span></div></div>
 <div class="person"><span class="av">EH</span><div><b>El Mehdi El Harchaoui</b><span>Opérations de transport, santé et sécurité</span></div></div>
-<div class="person"><span class="av">AB</span><div><b>Ahmed Bakkar</b><span>Responsable qualité</span></div></div>
 </div>
 </div>
 </section>

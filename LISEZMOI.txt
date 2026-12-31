@@ -6,10 +6,11 @@ Contenu :
 - video/camion.mp4 : la vidéo d'accueil.
 - video/logo-officiel.mp4 : l'animation du logo dans « À propos ».
 - img/camion-poster.jpg : l'image affichée avant le démarrage de la vidéo d'accueil.
+- docs/engagements-qualite-ai2r-trans.pdf : nos 7 engagements qualité, téléchargeables depuis le site.
 
 METTRE À JOUR LE SITE SUR GITHUB PAGES
 1. Ouvrez le dépôt sur github.com.
-2. Add file > Upload files : glissez index.html ET les dossiers video et img (sélectionnez tout le contenu du dossier).
+2. Add file > Upload files : glissez index.html ET les dossiers video, img et docs (sélectionnez tout le contenu du dossier).
 3. Commit changes, puis attendez 1 à 2 minutes et rechargez le site.
 Si l'animation du logo ne bouge pas, c'est que video/logo-officiel.mp4 n'a pas été envoyé :
 le logo s'affiche alors en image fixe.
