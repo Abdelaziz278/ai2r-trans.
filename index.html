@@ -175,6 +175,41 @@ table.obj{width:100%;border-collapse:collapse;font-size:16px}
 .quality{background:var(--soft)}
 .quality .qnum{background:#fff}
 
+.rgrid{align-items:start;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;margin-top:56px}
+@media(max-width:900px){.rgrid{grid-template-columns:minmax(0,1fr)}}
+.panel{background:var(--navy2);border:1px solid #22336b;border-radius:10px;padding:24px}
+.panel h3{margin:0;font-family:'Barlow Condensed',sans-serif;font-size:28px;line-height:1.05;color:#fff}
+.pnote{margin:6px 0 18px;font-size:14px;color:#8f9cc8}
+.months{list-style:none;margin:0;padding:0;height:220px;display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:8px;align-items:end}
+.months li{height:100%;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:6px}
+.months .b{width:100%;max-width:38px;background:var(--red2);border-radius:4px 4px 0 0;min-height:4px}
+.months .v{font-weight:700;font-size:15px;color:#fff}
+.months .m{font-size:13px;color:#b8c2e3;white-space:nowrap}
+.dest{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.dest li{display:grid;grid-template-columns:minmax(0,10.5em) minmax(0,1fr) 2.2em;gap:10px;align-items:center;font-size:15px}
+.dest .c{color:#e1e6f5}
+.dest .t{height:12px;background:#1b2b62;border-radius:6px;overflow:hidden}
+.dest .t i{display:block;height:100%;background:var(--blue2);border-radius:6px}
+.dest b{text-align:right;color:#fff}
+.sectors{margin-top:18px;padding-top:14px;border-top:1px solid #22336b;font-size:15px;color:#b8c2e3}
+.sectors p{margin:0 0 6px}.sectors b{color:#fff}
+@media(max-width:480px){.dest li{grid-template-columns:minmax(0,8em) minmax(0,1fr) 2em}.months{gap:4px}.months .m{font-size:11px}}
+.train{margin-top:48px;background:var(--navy);color:#fff;border-radius:12px;padding:clamp(22px,3vw,40px)}
+.train h3{margin:0 0 6px;font-family:'Barlow Condensed',sans-serif;font-weight:800;font-style:italic;text-transform:uppercase;font-size:clamp(28px,3vw,40px);line-height:1}
+.train .pnote{margin:0 0 22px}
+.tgrid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:24px 40px}
+@media(max-width:860px){.tgrid{grid-template-columns:minmax(0,1fr)}}
+.tsteps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+@media(max-width:520px){.tsteps{grid-template-columns:minmax(0,1fr)}}
+.tsteps li{background:var(--navy2);border:1px solid #22336b;border-radius:8px;padding:16px}
+.tsteps b{display:block;color:#fff;margin-bottom:4px}.tsteps span{font-size:15px;color:#b8c2e3}
+.tnums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;align-content:start}
+.tnums div{border-top:3px solid var(--red2);padding-top:10px}
+.tnums b{display:block;font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:clamp(30px,2.8vw,40px);line-height:1;white-space:nowrap}
+.tnums span{font-size:14px;color:#b8c2e3}
+.team{grid-template-columns:repeat(4,minmax(0,1fr))!important}
+@media(max-width:1000px){.team{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+@media(max-width:560px){.team{grid-template-columns:minmax(0,1fr)!important}}
 /* Flotte */
 .fleet{background:#fff}
 .fleet .fcard,.fleet .sup{background:var(--soft)}
@@ -421,6 +456,20 @@ footer .stack{display:flex;flex-direction:column;gap:8px}
 <p class="mapnote">Villes livrées en 2026 pour CEVA. Plus le point est grand, plus nous y livrons souvent.</p>
 </div>
 </div>
+
+<div class="wrap rgrid">
+<div class="panel">
+<h3>117 départs Maroc–Europe en 2026</h3>
+<p class="pnote">Voyages pour CEVA, par mois de départ, du 21 avril au 24 décembre.</p>
+<ol class="months" aria-label="Départs par mois en 2026"><li><span class="v">3</span><span class="b" style="height:13%"></span><span class="m">Avr.</span></li><li><span class="v">8</span><span class="b" style="height:35%"></span><span class="m">Mai</span></li><li><span class="v">10</span><span class="b" style="height:43%"></span><span class="m">Juin</span></li><li><span class="v">11</span><span class="b" style="height:48%"></span><span class="m">Juil.</span></li><li><span class="v">11</span><span class="b" style="height:48%"></span><span class="m">Août</span></li><li><span class="v">19</span><span class="b" style="height:83%"></span><span class="m">Sept.</span></li><li><span class="v">17</span><span class="b" style="height:74%"></span><span class="m">Oct.</span></li><li><span class="v">23</span><span class="b" style="height:100%"></span><span class="m">Nov.</span></li><li><span class="v">15</span><span class="b" style="height:65%"></span><span class="m">Déc.</span></li></ol>
+</div>
+<div class="panel">
+<h3>Où nous livrons en France</h3>
+<p class="pnote">Nombre de voyages passés par chaque ville, d’avril à décembre 2026. Un voyage peut en desservir plusieurs.</p>
+<ol class="dest"><li><span class="c">Méaulte</span><span class="t"><i style="width:100%"></i></span><b>26</b></li><li><span class="c">Rochefort</span><span class="t"><i style="width:81%"></i></span><b>21</b></li><li><span class="c">Saint-Nazaire, Montoir</span><span class="t"><i style="width:77%"></i></span><b>20</b></li><li><span class="c">Lyon et sa région</span><span class="t"><i style="width:62%"></i></span><b>16</b></li><li><span class="c">Vesoul</span><span class="t"><i style="width:50%"></i></span><b>13</b></li><li><span class="c">Toulouse</span><span class="t"><i style="width:42%"></i></span><b>11</b></li><li><span class="c">Étupes</span><span class="t"><i style="width:38%"></i></span><b>10</b></li><li><span class="c">Valenciennes, Nord</span><span class="t"><i style="width:27%"></i></span><b>7</b></li><li><span class="c">Région parisienne</span><span class="t"><i style="width:23%"></i></span><b>6</b></li><li><span class="c">Rennes</span><span class="t"><i style="width:19%"></i></span><b>5</b></li></ol>
+<div class="sectors"><p><b>Aéronautique</b> : usines du nord, de l’ouest et du sud-ouest de la France, au départ de Nouaceur.</p><p><b>Automobile</b> : sites de l’est, du nord et de l’ouest, au départ de Kénitra et de Tanger.</p></div>
+</div>
+</div>
 </section>
 
 <section class="sec quality" id="qualite">
@@ -461,14 +510,34 @@ footer .stack{display:flex;flex-direction:column;gap:8px}
 <div class="qnums" style="margin-top:18px">
 <div class="qnum"><b>35</b><span>points contrôlés dans notre grille d’auto-audit</span></div>
 <div class="qnum"><b>8</b><span>thèmes suivis dans un seul outil de gestion</span></div>
+<div class="qnum"><b>15</b><span>documents qualité signés par la gérante</span></div>
+<div class="qnum"><b>11 sur 11</b><span>chauffeurs formés et attestés</span></div>
 </div>
 <ul class="themes"><li>Management de la qualité</li><li>Documents</li><li>Audits internes</li><li>Incidents et réclamations</li><li>Chauffeurs</li><li>Véhicules</li><li>Sous-traitants</li><li>Opérations de transport</li></ul>
 </div>
 </div>
+<div class="train">
+<h3>La formation de nos chauffeurs</h3>
+<p class="pnote">Chaque chauffeur suit un parcours complet avant de rouler seul à l’international.</p>
+<div class="tgrid">
+<ol class="tsteps">
+<li><b>Intégration à l’embauche</b><span>Présentation de l’entreprise, de nos méthodes et des consignes.</span></li>
+<li><b>Accompagnement</b><span>Un conducteur expérimenté accompagne les premières missions internationales.</span></li>
+<li><b>Formation autonome</b><span>Des supports en français et en arabe, avec une mise en situation par module.</span></li>
+<li><b>Validation des acquis</b><span>Évaluation, décision d’autonomie et suivi individuel.</span></li>
+</ol>
+<div class="tnums">
+<div><b>6</b><span>modules : qualité, santé-sécurité, mission, sûreté, panne ou accident, incidents</span></div>
+<div><b>55 min</b><span>de contenu au total</span></div>
+<div><b>11 sur 11</b><span>chauffeurs attestés sur les 6 modules, le 27 décembre 2026</span></div>
+</div>
+</div>
+</div>
 <div class="team">
 <div class="person"><span class="av">NA</span><div><b>Naoual Akil</b><span>Gérante</span></div></div>
-<div class="person"><span class="av">AB</span><div><b>Ahmed Bakkar</b><span>Responsable qualité : réclamations, indicateurs, audits</span></div></div>
 <div class="person"><span class="av">EH</span><div><b>El Mehdi El Harchaoui</b><span>Opérations de transport, santé et sécurité</span></div></div>
+<div class="person"><span class="av">AB</span><div><b>Ahmed Bakkar</b><span>Responsable qualité : réclamations, indicateurs, audits</span></div></div>
+<div class="person"><span class="av">AD</span><div><b>Abdelaziz Diallo</b><span>Coordinateur qualité et formation</span></div></div>
 </div>
 </div>
 </section>
@@ -481,9 +550,9 @@ footer .stack{display:flex;flex-direction:column;gap:8px}
 <p class="lead">Des Scania et des Renault, tous suivis par GPS.</p>
 </div>
 <div class="fgrid">
-<div class="fcard"><b>4</b><h3>Maroc – Europe pour CEVA</h3><p>Dont deux Scania récents, de 2021 et 2022, sur les lignes vers la France.</p></div>
-<div class="fcard"><b>3</b><h3>Location avec chauffeur au Maroc</h3><p>Des tracteurs mis à disposition à l’année, dont un Renault T460.</p></div>
-<div class="fcard"><b>+56</b><h3>départs avec nos partenaires</h3><p>Avec des transporteurs marocains partenaires, nous avons doublé notre capacité en 2026.</p><div class="partners"><span>MRH2MARO</span><span>DHM Trans</span><span>C4M</span><span>Mortadi Trans</span><span>Samalog Trans</span></div></div>
+<div class="fcard"><b>4</b><h3>Maroc – Europe pour CEVA</h3><p>Deux Scania de 2021 et 2022 et deux Renault, sur les lignes vers la France.</p></div>
+<div class="fcard"><b>3</b><h3>Location avec chauffeur au Maroc</h3><p>Trois Renault mis à disposition à l’année, dont un T460.</p></div>
+<div class="fcard"><b>+56</b><h3>départs avec nos partenaires</h3><p>Quatre transporteurs marocains sous contrat écrit ont fait 56 départs en 2026, en plus des 60 de nos propres tracteurs.</p><div class="partners"><span>MRH2MARO · 23</span><span>DHM Trans · 22</span><span>C4M · 7</span><span>Mortadi Trans · 3</span></div></div>
 </div>
 <div class="supp">
 <h3>Nos fournisseurs de la route</h3>
